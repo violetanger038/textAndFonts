@@ -1,0 +1,11 @@
+body{ font-family: "Orbitron", sans-serif;
+background-image:url(starTrek.jpg) ; color: rgba(255, 255, 255, 0.6);}
+    h1{ text-align: center; text-decoration: underline;
+         font-size: 50px; letter-spacing: 10px;
+         font-variant-caps: titling-caps; }
+    div{ font-size: 20px;}
+    h2{ font-size: 1em; text-align: center; font-family: 'Press Start 2P', sans-serif;}
+    li{line-height:50px ;}
+    div#characters{font-size: 18px;}
+    h4{letter-spacing: 15px; text-align: center;}
+    h3{text-align: center; font-family: 'Press Start 2P' ,sans-serif;}
